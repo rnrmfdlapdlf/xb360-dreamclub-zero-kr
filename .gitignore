@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+Assets/
+docs/
+scripts/
+AGENTS.md
+THIRD_PARTY_NOTICES.txt
+*.user
+*.suo
+*.cache
+*.pdb
+*.nupkg
+*.zip
+dist/
+ui-preview.png
+__pycache__/
